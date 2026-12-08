@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "verified_on": "2026-12-04",
+  "partial_review": {"date": "2026-12-08", "scope": "公开制作规范中的素材格式、尺寸、大小、文案长度、GIF循环及账号头像横幅尺寸"},
+  "official_sources": [
+    "https://sticker.weixin.qq.com/cgi-bin/mmemoticon-bin/readtemplate?t=guide/index.html#/makingSpecifications",
+    "https://sticker.weixin.qq.com/cgi-bin/mmemoticonwebnode-bin/pages/ver/bulletin/notice?id=kXqnMndVduVB9OzG"
+  ],
+  "album": {
+    "sticker_count": {"min": 8, "max": 24},
+    "single_motion_mode": true
+  },
+  "sticker": {
+    "width": 240,
+    "height": 240,
+    "max_bytes": 512000,
+    "static_formats": ["PNG", "JPG", "JPEG", "GIF"],
+    "animated_formats": ["GIF"],
+    "animated_loop_required": true
+  },
+  "banner": {
+    "count": 1,
+    "width": 750,
+    "height": 400,
+    "max_bytes": 512000,
+    "formats": ["PNG", "JPG", "JPEG"],
+    "alpha": false,
+    "avoid_text": true,
+    "avoid_white_background": true
+  },
+  "cover": {
+    "count": 1,
+    "width": 240,
+    "height": 240,
+    "max_bytes": 512000,
+    "formats": ["PNG"],
+    "alpha": true,
+    "avoid_white_outline": true
+  },
+  "chat_icon": {
+    "count": 1,
+    "width": 50,
+    "height": 50,
+    "max_bytes": 102400,
+    "formats": ["PNG"],
+    "alpha": true,
+    "avoid_white_outline": true
+  },
+  "reward": {
+    "line_chars": {"min": 5, "max": 15},
+    "guide": {"count": 1, "width": 750, "height": 560, "max_bytes": 512000, "formats": ["PNG", "GIF"], "alpha": false},
+    "thanks": {"count": 1, "width": 750, "height": 750, "max_bytes": 512000, "formats": ["PNG", "GIF"], "alpha": false}
+  },
+  "copy": {
+    "album_name_max_chars": 8,
+    "album_intro_max_chars": 80,
+    "copyright_max_chars": 10,
+    "meaning_max_chars": 4
+  },
+  "observed_submission_ui": {
+    "recorded_on": "2026-12-06",
+    "source": "Creator-reported live WeChat Sticker submission UI",
+    "dynamic_thumbnails": {
+      "generated_after_gif_upload": true,
+      "keyframe_selection": true,
+      "manual_crop": true,
+      "separate_file_required": false
+    },
+    "evidence_file": {
+      "required": false,
+      "formats": ["JPG", "PNG", "BMP", "PDF"],
+      "limit_display_per_file": "10MB"
+    },
+    "artist_profile": {
+      "scope": "account",
+      "required_per_album": false,
+      "avatar": {"width": 640, "height": 640, "formats": ["JPEG", "PNG"], "limit_display": "500KB"},
+      "banner": {"width": 750, "height": 400, "formats": ["JPEG", "PNG"], "limit_display": "80KB"}
+    },
+    "ai_disclosure": {
+      "separate_entry_observed": false,
+      "marking_requirements_confirmed": false
+    }
+  },
+  "unconfirmed": {
+    "reward_thumbnail_term": true,
+    "ai_submission_policy": true,
+    "note": "Confirm these fields in the live submission UI before publishing."
+  }
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Lucius Sticker"
+  short_description: "从创意或角色图制作并检查微信表情投稿素材"
+  default_prompt: "Use $lucius-sticker to turn my original character or idea into a WeChat sticker pack."
+
